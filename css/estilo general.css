@@ -1,0 +1,62 @@
+*{
+    padding: 5px;
+    margin: 5px;
+}
+.padre{
+    background-color: gray;
+    border-radius: 18px;
+}
+.m{
+    background-color: lightgray;
+    border-radius: 18px 18px 0 0;
+    align-items: center;
+
+}
+.head{
+    background-color: lightgray;
+    border-radius: 18px 18px 0 0;
+    max-width:600px; 
+    margin:auto;
+}
+
+h1{
+    font-size: 25px;
+}
+.content{
+    background-color: lightgrey;
+    display: grid;
+    grid-template-columns:5fr;
+    grid-template-rows: 2fr 2fr 2fr;
+    grid-template-areas: "1 2 3"
+                         "1 2 3"
+                         "1 2 3";
+}
+.c1{
+    background-color: gray;
+    grid-area: 1;
+}
+.c2{
+    background-color: gray;
+    grid-area: 2;
+}
+.c3{
+    background-color: gray;
+    grid-area: 3;
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    grid-template-rows: 2fr;
+    grid-template-areas: "op4 op5";
+}
+.op4{
+    background-color: lightgray;
+    grid-area: op4;
+}
+.op5{
+    background-color: lightgray;
+    grid-area: op5;
+}
+.footer{
+    color: white;
+    background-color: rgb(28, 28, 28);
+    border-radius: 0 0 18px 18px;
+}
